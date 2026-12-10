@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>رحلة نحو النور</title>
 <link rel="artifact-thumbnail" href="thumb.jpg">
-<meta property="og:image" content="https://fatimah5si55.github.io/rihla-alnoor/thumb.jpg">
+<meta property="og:image" content="https://rihla-alnoor.github.io/thumb.jpg">
 <meta property="og:title" content="رحلةٌ نَحو النُور">
 <meta property="og:description" content="برنامجٌ عباديٌّ لشهر رجب الأصبّ — الأعمال اليومية والأدعية والمناسبات مع تتبّع الإنجاز.">
-<meta property="og:url" content="https://fatimah5si55.github.io/rihla-alnoor/">
+<meta property="og:url" content="https://rihla-alnoor.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="برنامجٌ عباديٌّ لشهر رجب الأصبّ — الأعمال اليومية والأدعية والمناسبات مع تتبّع الإنجاز.">
@@ -557,7 +557,7 @@ $('#bkPaste').onclick = () => {
 
 document.body.className = 'v-day';
 const PACT = 'فهل نتعاهد معًا؟\n﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ﴾ سورة المائدة | ٢\nرحلة نحو النور — برنامجٌ عباديٌّ لشهر رجب الأصبّ';
-const LINK = /claude\.ai|claudeusercontent|claude\.site/.test(location.hostname) || location.protocol === 'blob:' || location.protocol === 'about:' ? 'https://claude.ai/artifact/JqNaXszBUWnx8Fye5sJEwm' : location.href.split('#')[0];
+const LINK = /claude\.ai|claudeusercontent|claude\.site/.test(location.hostname) || location.protocol === 'blob:' || location.protocol === 'about:' ? 'https://rihla-alnoor.github.io/' : 'https://rihla-alnoor.github.io/';
 $('#sendPact').onclick = async () => {
   try { if (navigator.share) { await navigator.share({title:'رحلة نحو النور', text:PACT, url:LINK}); return; } } catch (er) { if (er && er.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(PACT + '\n' + LINK); toast('نُسخ العهد مع الرابط — أرسله لمن تحبّ'); } catch (er) { toast('انسخ الرابط: ' + LINK); }
