@@ -60,6 +60,25 @@ var(--bg)}
 .brand{font-size:clamp(44px,11.5vw,76px);color:var(--cream);text-shadow:0 2px 16px rgba(40,55,80,.35)}
 .sub{font:400 17px Amiri,serif;margin-top:8px;opacity:.95}
 .hdate{display:inline-block;margin-top:14px;border:1px solid light-dark(rgba(247,242,230,.75),rgba(239,232,214,.5));border-radius:99px;padding:5px 16px;font-size:14px}
+.htop{display:flex;flex-wrap:wrap-reverse;align-items:flex-start;gap:14px 16px}
+.htop>div:first-child{flex:1 1 240px}
+.zad{margin-inline-start:auto;flex:none;width:172px;position:relative;text-align:center;padding:30px 14px 14px;border-radius:86px 86px 18px 18px;background:light-dark(rgba(247,242,230,.92),rgba(51,64,86,.92));color:var(--ink);border:0;box-shadow:0 16px 34px -22px rgba(30,45,70,.8),inset 0 0 0 5px light-dark(rgba(247,242,230,.92),rgba(51,64,86,.92)),inset 0 0 0 6px light-dark(rgba(74,97,130,.45),rgba(233,225,204,.3));transition:transform .2s}
+.zad:hover{transform:translateY(-2px)}
+.zad:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.zad::before{content:"";position:absolute;inset:10px 10px auto;height:58px;border-radius:76px 76px 0 0;border:1px solid light-dark(rgba(74,97,130,.3),rgba(233,225,204,.2));border-bottom:0}
+.zad .zr{display:block;width:40px;height:34px;margin:0 auto 6px;background:center/100% no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-3%20-1%2054%2046%22%3E%3Cpath%20d%3D%22M0%2C0%20C8.5%2C-7%209%2C-20%200%2C-30%20C-9%2C-20%20-8.5%2C-7%200%2C0Z%22%20transform%3D%22translate%2824%2C36%29%20rotate%28-56%29%22%20fill%3D%22%234a6182%22%20stroke%3D%22%234a6182%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C0%20C8.5%2C-7%209%2C-20%200%2C-30%20C-9%2C-20%20-8.5%2C-7%200%2C0Z%22%20transform%3D%22translate%2824%2C36%29%20rotate%2856%29%22%20fill%3D%22%234a6182%22%20stroke%3D%22%234a6182%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C0%20C8.5%2C-7%209%2C-20%200%2C-30%20C-9%2C-20%20-8.5%2C-7%200%2C0Z%22%20transform%3D%22translate%2824%2C36%29%20rotate%280%29%22%20fill%3D%22%234a6182%22%20stroke%3D%22%234a6182%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2238%22%20r%3D%223.2%22%20fill%3D%22%234a6182%22/%3E%3Cpath%20d%3D%22M24%2C33%20C27%2C27%2027%2C19%2024%2C13%20C21%2C19%2021%2C27%2024%2C33Z%22%20fill%3D%22%23f5f0e4%22/%3E%3C/svg%3E")}
+.zad b{display:block;font:700 23px/1.1 Mirza,Amiri,serif;color:var(--deep)}
+.zad small{display:block;margin-top:7px;font:300 11.5px/1.65 "Readex Pro",sans-serif;color:var(--mute)}
+.zad .zdot{position:absolute;top:14px;inset-inline-end:22px;width:9px;height:9px;border-radius:50%;background:#5bb5e3;box-shadow:0 0 0 3px light-dark(rgba(247,242,230,.92),rgba(51,64,86,.92));animation:zp 2.4s ease-in-out infinite}
+@keyframes zp{50%{transform:scale(1.35)}}
+.zad.read .zdot{display:none}
+.zcard{position:relative;margin:10px 0 16px;padding:34px 20px 22px;border-radius:24px;background:linear-gradient(180deg,light-dark(#eef1f6,#22304a),var(--paper));border:1px solid light-dark(#cfd7e3,#3a4b66);text-align:center}
+.zcard i{position:absolute;top:-17px;inset-inline:0;margin:auto;width:42px;height:34px;background:var(--paper) center/78% no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-3%20-1%2054%2046%22%3E%3Cpath%20d%3D%22M0%2C0%20C8.5%2C-7%209%2C-20%200%2C-30%20C-9%2C-20%20-8.5%2C-7%200%2C0Z%22%20transform%3D%22translate%2824%2C36%29%20rotate%28-56%29%22%20fill%3D%22%234a6182%22%20stroke%3D%22%234a6182%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C0%20C8.5%2C-7%209%2C-20%200%2C-30%20C-9%2C-20%20-8.5%2C-7%200%2C0Z%22%20transform%3D%22translate%2824%2C36%29%20rotate%2856%29%22%20fill%3D%22%234a6182%22%20stroke%3D%22%234a6182%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C0%20C8.5%2C-7%209%2C-20%200%2C-30%20C-9%2C-20%20-8.5%2C-7%200%2C0Z%22%20transform%3D%22translate%2824%2C36%29%20rotate%280%29%22%20fill%3D%22%234a6182%22%20stroke%3D%22%234a6182%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2238%22%20r%3D%223.2%22%20fill%3D%22%234a6182%22/%3E%3Cpath%20d%3D%22M24%2C33%20C27%2C27%2027%2C19%2024%2C13%20C21%2C19%2021%2C27%2024%2C33Z%22%20fill%3D%22%23f5f0e4%22/%3E%3C/svg%3E");border-radius:12px}
+.zcard p{margin:0 0 6px;font:400 calc(19px*var(--fs,1))/1.95 Amiri,serif;color:var(--ink)}
+.zcard p.big{font-size:calc(23px*var(--fs,1));color:var(--deep);font-weight:700}
+.zcard hr{width:56px;margin:16px auto;border:0;border-top:1.5px solid light-dark(rgba(74,97,130,.35),rgba(233,225,204,.3))}
+.zcard .zq{font-size:calc(22px*var(--fs,1));color:var(--deep)}
+.zcard small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
 .intro{margin-top:34px;max-width:36em;color:var(--cream);text-shadow:0 1px 10px rgba(40,55,80,.3)}
 .intro h2{font-size:clamp(36px,9vw,52px);margin-bottom:12px}
 .intro p{margin:0 0 6px;font-size:18px;line-height:1.85;font-weight:300}
@@ -71,9 +90,13 @@ body:not(.v-day) .intro{display:none}
 <div class="band" aria-hidden="true"></div>
 <main class="wrap">
 <header class="hero">
+<div class="htop"><div>
 <h1 class="brand">رحلةٌ نَحو النُور</h1>
 <div class="sub">برنامجٌ عباديٌّ لشهر رجب الأصبّ</div>
 <div class="hdate" id="hdate">…</div>
+</div>
+<button class="zad" id="zadBtn" data-zad="1" aria-label="زاد السائرين — عبارة اليوم"><span class="zdot"></span><span class="zr"></span><b>زاد السائرين</b><small>نفحاتٌ من الحكمة، وإشراقاتٌ من المعرفة، وزادٌ يعين الروح على المسير إلى الله</small></button>
+</div>
 <section class="intro">
 <h2>إلى رجب نسير</h2>
 <p>ولعلّنا نبلغ رجب، وقد تغيّر في قلوبنا شيء…</p>
@@ -434,7 +457,7 @@ function renderHead() {
 }
 function renderDays() {
   $('#days').innerHTML = Array.from({length:30}, (_, i) => { const d = i + 1; return `<button class="dc${d === sel ? ' on' : ''}${d === curDay ? ' now' : ''}" data-d="${d}" role="tab" aria-selected="${d === sel}" aria-label="يوم ${d}"><i>${esc(wName(d).replace('ال', '').slice(0, 5))}</i><b>${ar(d)}</b><s style="--p:${Math.round(dayPct(d) * 100)}%"></s></button>`; }).join('');
-  const c = $('#days .on'); if (c) c.scrollIntoView({inline:'center', block:'nearest'});
+  const c = $('#days .on'), dp = $('#days'); if (c && dp) { const pr = dp.getBoundingClientRect(), cr = c.getBoundingClientRect(); dp.scrollLeft += (cr.left + cr.width / 2) - (pr.left + pr.width / 2); }
 }
 const ORD = ['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن','التاسع','العاشر'];
 function dayTitle(d) { if (d <= 10) return 'اليوم ' + ORD[d - 1]; return 'اليوم ' + ar(d) + ' من رجب'; }
@@ -479,7 +502,7 @@ function renderMonth() {
   $('#offV').textContent = (S.adj > 0 ? '+' : '') + ar(S.adj || 0);
   $('#fsV').textContent = ar(Math.round(S.fs * 100)) + '٪';
 }
-function render() { renderHead(); renderDays(); renderToday(); renderList(); renderEvents(); renderMonth(); document.documentElement.style.setProperty('--fs', S.fs); }
+function render() { const zb = $('#zadBtn'); if (zb) zb.classList.toggle('read', S.zr === (curDay || 1)); renderHead(); renderDays(); renderToday(); renderList(); renderEvents(); renderMonth(); document.documentElement.style.setProperty('--fs', S.fs); }
 
 /* الورقة المنبثقة */
 let cur = null;
@@ -501,6 +524,16 @@ function footItem() {
   $('#shF').innerHTML = it.parts.map(p => { const v = o[it.id + '.' + p.k] || 0;
     return p.c ? `<div class="ctr"><button class="tap${v >= p.c ? ' ok' : ''}" data-tap="${p.k}" aria-label="عدّ ${esc(p.l)}">${v >= p.c ? '✓' : '+١'}</button><span class="lb">${esc(p.l)}<b>${ar(v)} / ${ar(p.c)}</b></span><button class="mn" data-dec="${p.k}" aria-label="إنقاص">−</button></div>`
       : `<button class="chk${v ? ' done' : ''}" data-tg="${p.k}">${v ? '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' : ''}${esc(p.l)}</button>`; }).join('');
+}
+function zadFor(d) { const Z = R.zad || {}; let k = Math.max(1, d || 1); while (k > 0 && !Z[k]) k--; if (!Z[k]) { k = Math.min(...Object.keys(Z).map(Number)); } return Z[k] ? {d:k, z:Z[k]} : null; }
+function openZad() {
+  const x = zadFor(curDay || 1); cur = {k:'zad'};
+  $('#shTag').textContent = x ? ar(x.d) + ' رجب · عبارة اليوم' : 'عبارة اليوم';
+  $('#shT').textContent = 'زاد السائرين';
+  const z = x && x.z;
+  $('#shB').innerHTML = z ? `<div class="zcard"><i></i>${(z.l || []).map((t, i) => `<p class="${i ? 'big' : ''}">${esc(t)}</p>`).join('')}${z.n || z.q ? '<hr>' : ''}${z.n ? `<p>${esc(z.n)}</p>` : ''}${z.q ? `<p class="zq">${esc(z.q)}</p>` : ''}${z.src ? `<small>${esc(z.src)}</small>` : ''}</div><p class="aft" style="text-align:center">عبارةٌ جديدة كلّ يوم من أيام رجب</p>` : '<p class="src">تصلك عبارة اليوم قريبًا.</p>';
+  $('#shF').innerHTML = '';
+  S.zr = curDay || 1; save(); $('#zadBtn').classList.add('read'); show();
 }
 function openFri() {
   cur = {k:'fr'}; const it = R.friday;
@@ -544,6 +577,7 @@ document.addEventListener('click', e => {
   if (b.dataset.qf) { S.fr[sel] = !S.fr[sel]; buzz(); save(); render(); if (S.fr[sel]) toast('تمّ — تقبّل الله'); return; }
   if (b.dataset.qe) { const ev = R.special.find(x => x.id === b.dataset.qe), was = evFrac(ev) >= 1; S.sp[ev.id] = {}; if (!was) ev.steps.forEach((_, i) => S.sp[ev.id][i] = true); buzz(); save(); render(); if (!was) toast('تمّ — تقبّل الله'); return; }
   if (b.dataset.it) return openItem(b.dataset.it);
+  if (b.dataset.zad) return openZad();
   if (b.dataset.fr) return openFri();
   if (b.dataset.ev) return openEv(b.dataset.ev);
   if (!cur) return;
